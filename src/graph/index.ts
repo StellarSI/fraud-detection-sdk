@@ -13,7 +13,22 @@ export type {
   GraphTraversalOptions,
   GraphView,
   GraphVisit,
+  GraphFeature,
+  GraphLike,
 } from "./types.js";
+
+export {
+  GraphFeatureRegistry,
+  createClusteringGraphFeature,
+  createDefaultGraphFeatures,
+  createDegreeGraphFeature,
+  createFundFlowGraphFeature,
+  createGraphFeatureRegistry,
+} from "./plugins.js";
+export type {
+  GraphFeatureOptions,
+  GraphFeatureRegistryOptions,
+} from "./plugins.js";
 
 export {
   ConnectedComponentsClustering,
