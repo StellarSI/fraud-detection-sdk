@@ -303,7 +303,7 @@ export {
   createGraphFeatureRegistry,
 } from "./graph/plugins.js";
 export type {
-  GraphFeatureOptions,
+  GraphPluginOptions,
   GraphFeatureRegistryOptions,
 } from "./graph/plugins.js";
 export {

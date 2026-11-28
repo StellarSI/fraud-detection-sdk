@@ -14,7 +14,7 @@ import type { FeatureMap } from "../features/types.js";
 import type { GraphFeature, GraphLike } from "./types.js";
 
 /** Options for the built-in graph features. */
-export interface GraphFeatureOptions {
+export interface GraphPluginOptions {
   /** Seed for fund-flow tracing; defaults to the account with most outgoing edges. */
   readonly seedAccount?: string;
   /** Maximum hops for fund-flow tracing. Default: 4. */
@@ -66,7 +66,7 @@ export function createClusteringGraphFeature(): GraphFeature {
 
 /** Bounded fund-flow tracing as a graph feature. */
 export function createFundFlowGraphFeature(
-  options: GraphFeatureOptions = {}
+  options: GraphPluginOptions = {}
 ): GraphFeature {
   const maxDepth = resolveMaxDepth(options.maxDepth);
   return {
@@ -147,7 +147,7 @@ export function createDegreeGraphFeature(): GraphFeature {
 
 /** Creates the three built-in graph features (#44, #45, #47). */
 export function createDefaultGraphFeatures(
-  options: GraphFeatureOptions = {}
+  options: GraphPluginOptions = {}
 ): GraphFeature[] {
   return [
     createClusteringGraphFeature(),

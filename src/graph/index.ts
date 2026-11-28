@@ -26,7 +26,7 @@ export {
   createGraphFeatureRegistry,
 } from "./plugins.js";
 export type {
-  GraphFeatureOptions,
+  GraphPluginOptions,
   GraphFeatureRegistryOptions,
 } from "./plugins.js";
 
