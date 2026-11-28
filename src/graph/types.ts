@@ -8,6 +8,8 @@
  * graph can be built and inspected without any infrastructure.
  */
 
+import type { FeatureMap } from "../features/types.js";
+
 /** Which adjacency view a query or traversal uses. */
 export type GraphView = "directed-out" | "directed-in" | "undirected";
 
@@ -64,4 +66,35 @@ export interface GraphVisit {
   readonly id: string;
   /** Hops from the start node (the start has depth 0). */
   readonly depth: number;
+}
+
+/** Structural graph surface consumed by graph features (issues #46, #48). */
+export interface GraphLike {
+  hasNode(id: string): boolean;
+  nodeIds(): string[];
+  neighbors(id: string, view?: GraphView): string[];
+  outNeighbors(id: string): string[];
+  inNeighbors(id: string): string[];
+  edges(): ReadonlyArray<{
+    readonly id: string;
+    readonly from: string;
+    readonly to: string;
+    readonly amount?: number;
+    readonly asset?: string;
+  }>;
+  readonly truncated: boolean;
+}
+
+/**
+ * A pluggable graph feature (issue #48).
+ *
+ * Implementations are pure functions of the graph: the same graph always
+ * produces the same flat feature map, so new algorithms can be added without
+ * changing consumers or the registry.
+ */
+export interface GraphFeature {
+  /** Stable feature id, also the key prefix used by the registry. */
+  readonly id: string;
+  /** Computes this feature family's map from the shared graph. */
+  compute(graph: GraphLike): FeatureMap;
 }
