@@ -63,6 +63,18 @@ export type {
 } from "../graph/clustering.js";
 
 export {
+  DEFAULT_DEGREE_WINDOW_LEDGERS,
+  createDegreeFeatureProvider,
+  degreeFeaturesToFeatureMap,
+  extractDegreeFeatures,
+} from "../graph/degreeFeatures.js";
+export type {
+  DegreeFeatureOptions,
+  DegreeFeatureProviderOptions,
+  DegreeFeatures,
+} from "../graph/degreeFeatures.js";
+
+export {
   DEFAULT_TRUSTLINE_CHURN_WINDOW_MS,
   NATIVE_ASSET_ID,
   canonicalAssetId,
