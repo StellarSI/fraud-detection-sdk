@@ -51,3 +51,15 @@ export type {
   FundFlowPath,
   FundFlowTrace,
 } from "./fundFlow.js";
+
+export {
+  DEFAULT_DEGREE_WINDOW_LEDGERS,
+  createDegreeFeatureProvider,
+  degreeFeaturesToFeatureMap,
+  extractDegreeFeatures,
+} from "./degreeFeatures.js";
+export type {
+  DegreeFeatureOptions,
+  DegreeFeatureProviderOptions,
+  DegreeFeatures,
+} from "./degreeFeatures.js";

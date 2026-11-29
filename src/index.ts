@@ -328,6 +328,17 @@ export type {
   FundFlowTrace,
 } from "./graph/fundFlow.js";
 export {
+  DEFAULT_DEGREE_WINDOW_LEDGERS,
+  createDegreeFeatureProvider,
+  degreeFeaturesToFeatureMap,
+  extractDegreeFeatures,
+} from "./graph/degreeFeatures.js";
+export type {
+  DegreeFeatureOptions,
+  DegreeFeatureProviderOptions,
+  DegreeFeatures,
+} from "./graph/degreeFeatures.js";
+export {
   FeatureRegistry,
   createFeatureRegistry,
   createDefaultFeatureRegistry,

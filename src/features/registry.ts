@@ -30,6 +30,7 @@ import type { FeatureContext, FeatureMap, FeatureProvider } from "./types.js";
 import { createVelocityFeatureProvider } from "./velocity.js";
 import { createGraphFeatureProvider } from "./graph.js";
 import { createClusteringFeatureProvider } from "../graph/clustering.js";
+import { createDegreeFeatureProvider } from "../graph/degreeFeatures.js";
 import { createAssetFeatureProvider } from "./assets.js";
 import { createMemoFeatureProvider } from "./memo.js";
 import { createLifecycleFeatureProvider } from "./lifecycle.js";
@@ -251,7 +252,7 @@ export class FeatureRegistry {
   }
 }
 
-/** Creates the six built-in feature providers (#19-#23, #44). */
+/** Creates the seven built-in feature providers (#19-#23, #44, #47). */
 export function createDefaultFeatureProviders(): FeatureProvider[] {
   return [
     createVelocityFeatureProvider(),
@@ -260,6 +261,7 @@ export function createDefaultFeatureProviders(): FeatureProvider[] {
     createMemoFeatureProvider(),
     createLifecycleFeatureProvider(),
     createClusteringFeatureProvider(),
+    createDegreeFeatureProvider(),
   ];
 }
 
