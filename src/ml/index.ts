@@ -1,18 +1,4 @@
-/** ML tier contracts and feature vector bridge (issues #49, #50). */
-
-export {
-  createMLModelPlugin,
-  isMLModel,
-  validateMLModelMetadata,
-} from "./types.js";
-export type {
-  MLModel,
-  MLModelKind,
-  MLModelMetadata,
-  MLModelPlugin,
-  MLModelPluginConfig,
-  MLModelPluginOptions,
-} from "./types.js";
+/** ML feature vector bridge (issue #50). */
 
 export {
   CURRENT_FEATURE_SCHEMA_VERSION,
