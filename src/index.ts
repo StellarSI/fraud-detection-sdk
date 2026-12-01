@@ -291,7 +291,21 @@ export type {
   GraphTraversalOptions,
   GraphView,
   GraphVisit,
+  GraphFeature,
+  GraphLike,
 } from "./graph/types.js";
+export {
+  GraphFeatureRegistry,
+  createClusteringGraphFeature,
+  createDefaultGraphFeatures,
+  createDegreeGraphFeature,
+  createFundFlowGraphFeature,
+  createGraphFeatureRegistry,
+} from "./graph/plugins.js";
+export type {
+  GraphPluginOptions,
+  GraphFeatureRegistryOptions,
+} from "./graph/plugins.js";
 export {
   ConnectedComponentsClustering,
   LabelPropagationClustering,
