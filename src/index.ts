@@ -512,6 +512,19 @@ export type {
   ModelPluginOptions,
 } from "./models/types.js";
 export {
+  CURRENT_FEATURE_SCHEMA_VERSION,
+  DEFAULT_FEATURE_SCHEMA,
+  buildVector,
+  schemaFingerprint,
+} from "./ml/featureVector.js";
+export type {
+  BuildVectorOptions,
+  FeatureField,
+  FeatureValueType,
+  FeatureVector,
+  FeatureVectorSchema,
+} from "./ml/featureVector.js";
+export {
   createRulesModelPlugin,
   createStatisticalModelPlugin,
   createMLModelPlugin,
