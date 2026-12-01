@@ -82,7 +82,7 @@ function makeContext(overrides: Partial<FeatureContext> = {}): FeatureContext {
 }
 
 describe("FeatureRegistry", () => {
-  it("registers all six feature families and runs them through the pipeline", () => {
+  it("registers all seven feature families and runs them through the pipeline", () => {
     const registry = createDefaultFeatureRegistry();
 
     expect(registry.providerNames()).toEqual([
@@ -92,6 +92,7 @@ describe("FeatureRegistry", () => {
       "memo",
       "lifecycle",
       "counterparty-clustering",
+      "degree",
     ]);
 
     const map = registry.compute(makeContext());
@@ -102,6 +103,7 @@ describe("FeatureRegistry", () => {
     expect(map["assetTrustlineCount"]).toBe(0);
     expect(map["memoTotalCount"]).toBe(2);
     expect(map["lifecycleTransactionCount"]).toBe(2);
+    expect(map["degreeTotalTxCount"]).toBe(2);
   });
 
   it("produces a uniform FeatureMap for downstream models", () => {
@@ -154,11 +156,11 @@ describe("FeatureRegistry", () => {
 
   it("toggles providers at runtime with setEnabled", () => {
     const registry = createDefaultFeatureRegistry();
-    expect(registry.enabledProviders()).toHaveLength(6);
+    expect(registry.enabledProviders()).toHaveLength(7);
 
     registry.setEnabled("memo", false);
     expect(registry.isEnabled("memo")).toBe(false);
-    expect(registry.enabledProviders()).toHaveLength(5);
+    expect(registry.enabledProviders()).toHaveLength(6);
 
     const map = registry.compute(makeContext());
     expect(map["memoTotalCount"]).toBeUndefined();
@@ -208,13 +210,14 @@ describe("FeatureRegistry", () => {
   it("exposes list, get, and has helpers", () => {
     const registry = createDefaultFeatureRegistry();
 
-    expect(registry.list()).toHaveLength(6);
+    expect(registry.list()).toHaveLength(7);
     expect(registry.has("velocity")).toBe(true);
     expect(registry.has("counterparty-clustering")).toBe(true);
+    expect(registry.has("degree")).toBe(true);
     expect(registry.has("nope")).toBe(false);
     expect(registry.get("velocity")?.name).toBe("velocity");
     expect(registry.get("nope")).toBeUndefined();
-    expect(createDefaultFeatureProviders()).toHaveLength(6);
+    expect(createDefaultFeatureProviders()).toHaveLength(7);
   });
 });
 

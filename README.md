@@ -127,6 +127,7 @@ The SDK consists of these core modules:
 | `features/graph` | Bounded counterparty graph, degree, clustering, reachability |
 | `graph/fundFlow` | Bounded fund-flow tracing with depth and amount filters |
 | `graph/plugins` | Pluggable graph-feature interface and registry |
+| `graph/degreeFeatures` | Reusable in/out/total degree with a recent-ledger window |
 | `graph` | Shared bounded graph types, directed/undirected views and traversal |
 | `features/asset` | Balance/trustline features and trustline churn |
 | `features/memo` | Memo hygiene: sanitization, type validation, reuse counts |
