@@ -525,6 +525,14 @@ export type {
   ModelPlugin,
   ModelPluginOptions,
 } from "./models/types.js";
+export { isMLModel, validateMLModelMetadata } from "./ml/types.js";
+export type {
+  MLModel,
+  MLModelKind,
+  MLModelMetadata,
+  MLModelPlugin,
+  MLModelPluginConfig,
+} from "./ml/types.js";
 export {
   createRulesModelPlugin,
   createStatisticalModelPlugin,
