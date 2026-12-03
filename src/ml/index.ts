@@ -1,4 +1,19 @@
-/** ML feature vector bridge (issue #50). */
+/** ML tier contracts and tooling (issues #49-#53). */
+
+export {
+  MODEL_ARTIFACT_MAGIC,
+  MODEL_ARTIFACT_VERSION,
+  SerializationError,
+  decode,
+  load,
+  serialize,
+  validateArtifact,
+} from "./serialization.js";
+export type {
+  LoadedModel,
+  ModelArtifact,
+  SerializableModel,
+} from "./serialization.js";
 
 export {
   CURRENT_FEATURE_SCHEMA_VERSION,
