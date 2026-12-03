@@ -135,7 +135,7 @@ export function buildTrainingDataset(
           `expected ${schema.fields.length}`
       );
     }
-    const features = record.features.map((value, position) => {
+    const features = record.features.map((value: unknown, position: number) => {
       if (typeof value !== "number" || !Number.isFinite(value)) {
         throw new ValidationError(
           `training example ${index} feature ${position} must be finite`
