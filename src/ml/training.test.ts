@@ -34,7 +34,25 @@ describe("model training (issue #51)", () => {
     const first = trainModel(examples, { schema });
     const second = trainModel(examples, { schema });
 
-    expect(first).toEqual(second);
+    // The predict callbacks are distinct function instances; compare the
+    // deterministic model state instead.
+    expect({
+      id: first.id,
+      version: first.version,
+      algorithm: first.algorithm,
+      schemaVersion: first.schemaVersion,
+      weights: first.weights,
+      bias: first.bias,
+      metrics: first.metrics,
+    }).toEqual({
+      id: second.id,
+      version: second.version,
+      algorithm: second.algorithm,
+      schemaVersion: second.schemaVersion,
+      weights: second.weights,
+      bias: second.bias,
+      metrics: second.metrics,
+    });
     expect(first.weights).toHaveLength(3);
     expect(first.algorithm).toBe("logistic-regression");
     expect(first.metrics.examples).toBe(4);
