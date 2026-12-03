@@ -1,4 +1,19 @@
-/** ML feature vector bridge (issue #50). */
+/** ML tier contracts and tooling (issues #49-#53). */
+
+export {
+  buildTrainingDataset,
+  logisticRegression,
+  trainModel,
+} from "./training.js";
+export type {
+  FittedWeights,
+  TrainedModel,
+  TrainingAlgorithm,
+  TrainingDataset,
+  TrainingExample,
+  TrainingMetrics,
+  TrainingOptions,
+} from "./training.js";
 
 export {
   CURRENT_FEATURE_SCHEMA_VERSION,

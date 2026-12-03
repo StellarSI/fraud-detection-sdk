@@ -534,6 +534,20 @@ export type {
   MLModelPluginConfig,
 } from "./ml/types.js";
 export {
+  buildTrainingDataset,
+  logisticRegression,
+  trainModel,
+} from "./ml/training.js";
+export type {
+  FittedWeights,
+  TrainedModel,
+  TrainingAlgorithm,
+  TrainingDataset,
+  TrainingExample,
+  TrainingMetrics,
+  TrainingOptions,
+} from "./ml/training.js";
+export {
   CURRENT_FEATURE_SCHEMA_VERSION,
   DEFAULT_FEATURE_SCHEMA,
   buildVector,
