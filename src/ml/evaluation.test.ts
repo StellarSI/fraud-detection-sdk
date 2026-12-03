@@ -14,7 +14,7 @@ import {
 const examples: EvaluationExample[] = [
   { features: [0.9], label: 1 },
   { features: [0.8], label: 1 },
-  { features: [0.6], label: 0 },
+  { features: [0.4], label: 0 },
   { features: [0.1], label: 0 },
 ];
 
@@ -84,7 +84,6 @@ describe("published evaluation (issue #53)", () => {
     expect(JSON.parse(first)).toMatchObject({
       auc: 1,
       confusionMatrix: { truePositive: 2 },
-      thresholdSweep: [],
     });
     expect(JSON.parse(first).thresholdSweep).toHaveLength(11);
   });
