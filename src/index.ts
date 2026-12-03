@@ -291,7 +291,21 @@ export type {
   GraphTraversalOptions,
   GraphView,
   GraphVisit,
+  GraphFeature,
+  GraphLike,
 } from "./graph/types.js";
+export {
+  GraphFeatureRegistry,
+  createClusteringGraphFeature,
+  createDefaultGraphFeatures,
+  createDegreeGraphFeature,
+  createFundFlowGraphFeature,
+  createGraphFeatureRegistry,
+} from "./graph/plugins.js";
+export type {
+  GraphPluginOptions,
+  GraphFeatureRegistryOptions,
+} from "./graph/plugins.js";
 export {
   ConnectedComponentsClustering,
   LabelPropagationClustering,
@@ -511,6 +525,14 @@ export type {
   ModelPlugin,
   ModelPluginOptions,
 } from "./models/types.js";
+export { isMLModel, validateMLModelMetadata } from "./ml/types.js";
+export type {
+  MLModel,
+  MLModelKind,
+  MLModelMetadata,
+  MLModelPlugin,
+  MLModelPluginConfig,
+} from "./ml/types.js";
 export {
   CURRENT_FEATURE_SCHEMA_VERSION,
   DEFAULT_FEATURE_SCHEMA,

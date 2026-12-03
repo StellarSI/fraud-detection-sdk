@@ -126,8 +126,10 @@ The SDK consists of these core modules:
 | `features/velocity` | Velocity features over configurable time windows |
 | `features/graph` | Bounded counterparty graph, degree, clustering, reachability |
 | `graph/fundFlow` | Bounded fund-flow tracing with depth and amount filters |
+| `graph/plugins` | Pluggable graph-feature interface and registry |
 | `graph/degreeFeatures` | Reusable in/out/total degree with a recent-ledger window |
 | `ml/featureVector` | Versioned feature schema and stable numeric vector builder |
+| `ml/types` | Versioned ML model interface and unified plugin adapter |
 | `graph` | Shared bounded graph types, directed/undirected views and traversal |
 | `features/asset` | Balance/trustline features and trustline churn |
 | `features/memo` | Memo hygiene: sanitization, type validation, reuse counts |
