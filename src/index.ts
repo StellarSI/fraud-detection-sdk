@@ -534,6 +534,21 @@ export type {
   MLModelPluginConfig,
 } from "./ml/types.js";
 export {
+  areaUnderCurve,
+  evaluateModel,
+  reportToJson,
+  scoreExamples,
+  sweepThresholds,
+} from "./ml/evaluation.js";
+export type {
+  ConfusionMatrix,
+  EvaluationExample,
+  EvaluationModel,
+  EvaluationOptions,
+  EvaluationReport,
+  ThresholdPoint,
+} from "./ml/evaluation.js";
+export {
   CURRENT_FEATURE_SCHEMA_VERSION,
   DEFAULT_FEATURE_SCHEMA,
   buildVector,

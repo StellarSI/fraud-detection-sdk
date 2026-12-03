@@ -1,4 +1,20 @@
-/** ML feature vector bridge (issue #50). */
+/** ML tier contracts and tooling (issues #49-#53). */
+
+export {
+  areaUnderCurve,
+  evaluateModel,
+  reportToJson,
+  scoreExamples,
+  sweepThresholds,
+} from "./evaluation.js";
+export type {
+  ConfusionMatrix,
+  EvaluationExample,
+  EvaluationModel,
+  EvaluationOptions,
+  EvaluationReport,
+  ThresholdPoint,
+} from "./evaluation.js";
 
 export {
   CURRENT_FEATURE_SCHEMA_VERSION,
