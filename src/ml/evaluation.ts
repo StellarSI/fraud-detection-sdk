@@ -216,7 +216,9 @@ export function evaluateModel(
 
 /** Serializes a report to a stable JSON string for publication. */
 export function reportToJson(report: EvaluationReport): string {
-  return JSON.stringify(report, Object.keys(report).sort());
+  // Reports are constructed with a fixed key order, so plain stringify is
+  // stable. An array replacer would drop nested confusion-matrix keys.
+  return JSON.stringify(report);
 }
 
 export default evaluateModel;
