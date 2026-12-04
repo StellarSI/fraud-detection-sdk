@@ -129,6 +129,7 @@ The SDK consists of these core modules:
 | `graph/plugins` | Pluggable graph-feature interface and registry |
 | `graph/degreeFeatures` | Reusable in/out/total degree with a recent-ledger window |
 | `ml/featureVector` | Versioned feature schema and stable numeric vector builder |
+| `ml/serialization` | Versioned, validated model artifacts for persistence |
 | `ml/types` | Versioned ML model interface and unified plugin adapter |
 | `graph` | Shared bounded graph types, directed/undirected views and traversal |
 | `features/asset` | Balance/trustline features and trustline churn |
