@@ -534,6 +534,20 @@ export type {
   MLModelPluginConfig,
 } from "./ml/types.js";
 export {
+  MODEL_ARTIFACT_MAGIC,
+  MODEL_ARTIFACT_VERSION,
+  SerializationError,
+  decode,
+  load,
+  serialize,
+  validateArtifact,
+} from "./ml/serialization.js";
+export type {
+  LoadedModel,
+  ModelArtifact,
+  SerializableModel,
+} from "./ml/serialization.js";
+export {
   areaUnderCurve,
   evaluateModel,
   reportToJson,
