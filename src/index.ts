@@ -534,6 +534,20 @@ export type {
   MLModelPluginConfig,
 } from "./ml/types.js";
 export {
+  buildTrainingDataset,
+  logisticRegression,
+  trainModel,
+} from "./ml/training.js";
+export type {
+  FittedWeights,
+  TrainedModel,
+  TrainingAlgorithm,
+  TrainingDataset,
+  TrainingExample,
+  TrainingMetrics,
+  TrainingOptions,
+} from "./ml/training.js";
+export {
   MODEL_ARTIFACT_MAGIC,
   MODEL_ARTIFACT_VERSION,
   SerializationError,

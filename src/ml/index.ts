@@ -1,6 +1,21 @@
 /** ML tier contracts and tooling (issues #49-#53). */
 
 export {
+  buildTrainingDataset,
+  logisticRegression,
+  trainModel,
+} from "./training.js";
+export type {
+  FittedWeights,
+  TrainedModel,
+  TrainingAlgorithm,
+  TrainingDataset,
+  TrainingExample,
+  TrainingMetrics,
+  TrainingOptions,
+} from "./training.js";
+
+export {
   MODEL_ARTIFACT_MAGIC,
   MODEL_ARTIFACT_VERSION,
   SerializationError,
