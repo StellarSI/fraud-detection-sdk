@@ -14,6 +14,8 @@ export type {
   TrainingMetrics,
   TrainingOptions,
 } from "./training.js";
+
+export {
   MODEL_ARTIFACT_MAGIC,
   MODEL_ARTIFACT_VERSION,
   SerializationError,
