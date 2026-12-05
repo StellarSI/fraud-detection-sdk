@@ -14,6 +14,19 @@ export type {
   TrainingMetrics,
   TrainingOptions,
 } from "./training.js";
+  MODEL_ARTIFACT_MAGIC,
+  MODEL_ARTIFACT_VERSION,
+  SerializationError,
+  decode,
+  load,
+  serialize,
+  validateArtifact,
+} from "./serialization.js";
+export type {
+  LoadedModel,
+  ModelArtifact,
+  SerializableModel,
+} from "./serialization.js";
 
 export {
   CURRENT_FEATURE_SCHEMA_VERSION,
