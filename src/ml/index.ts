@@ -16,6 +16,22 @@ export type {
 } from "./serialization.js";
 
 export {
+  areaUnderCurve,
+  evaluateModel,
+  reportToJson,
+  scoreExamples,
+  sweepThresholds,
+} from "./evaluation.js";
+export type {
+  ConfusionMatrix,
+  EvaluationExample,
+  EvaluationModel,
+  EvaluationOptions,
+  EvaluationReport,
+  ThresholdPoint,
+} from "./evaluation.js";
+
+export {
   CURRENT_FEATURE_SCHEMA_VERSION,
   DEFAULT_FEATURE_SCHEMA,
   buildVector,
