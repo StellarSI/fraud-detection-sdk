@@ -130,6 +130,7 @@ The SDK consists of these core modules:
 | `graph/degreeFeatures` | Reusable in/out/total degree with a recent-ledger window |
 | `ml/featureVector` | Versioned feature schema and stable numeric vector builder |
 | `ml/evaluation` | Precision/recall/F1/AUC, confusion matrix and threshold sweeps |
+| `streaming/filters` | Composable asset/account filters evaluated before scoring |
 | `ml/training` | Deterministic trainer for labeled feature vectors |
 | `ml/serialization` | Versioned, validated model artifacts for persistence |
 | `ml/types` | Versioned ML model interface and unified plugin adapter |
