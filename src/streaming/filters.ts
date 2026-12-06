@@ -37,8 +37,8 @@ function nonEmptyString(value: unknown, label: string): string {
 }
 
 function assetList(value: unknown, label: string): string[] {
-  if (!Array.isArray(value)) {
-    throw new ValidationError(`${label} must be an array of canonical asset ids`);
+  if (!Array.isArray(value) || value.length === 0) {
+    throw new ValidationError(`${label} must be a non-empty array of canonical asset ids`);
   }
   return value.map((entry, index) => {
     const asset = nonEmptyString(entry, `${label}[${index}]`);
@@ -52,8 +52,8 @@ function assetList(value: unknown, label: string): string[] {
 }
 
 function accountList(value: unknown, label: string): string[] {
-  if (!Array.isArray(value)) {
-    throw new ValidationError(`${label} must be an array of account ids`);
+  if (!Array.isArray(value) || value.length === 0) {
+    throw new ValidationError(`${label} must be a non-empty array of account ids`);
   }
   return value.map((entry, index) => nonEmptyString(entry, `${label}[${index}]`));
 }

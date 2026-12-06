@@ -40,7 +40,7 @@ describe("composable stream filters (issue #56)", () => {
   it("composes with AND, OR and negation", () => {
     const asset = assetFilter(["USDC:GISSUER"]);
     const account = accountFilter(["GRECIPIENT"]);
-    const otherAccount = accountFilter(["GSENDER"]);
+    const otherAccount = accountFilter(["GUNRELATED"]);
 
     expect(allOf([asset, account]).matches(operation)).toBe(true);
     expect(allOf([asset, otherAccount]).matches(operation)).toBe(false);
