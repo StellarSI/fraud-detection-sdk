@@ -548,6 +548,13 @@ export type {
   TrainingOptions,
 } from "./ml/training.js";
 export {
+  MODEL_CARD_SECTIONS,
+  RESPONSIBLE_USE_REFERENCE,
+  generateModelCard,
+  renderModelCard,
+} from "./ml/modelCard.js";
+export type { ModelCard, ModelCardInput } from "./ml/modelCard.js";
+export {
   MODEL_ARTIFACT_MAGIC,
   MODEL_ARTIFACT_VERSION,
   SerializationError,
