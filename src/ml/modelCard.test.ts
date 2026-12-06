@@ -89,7 +89,11 @@ describe("model cards (issue #54)", () => {
     expect(markdown).toBe(renderModelCard(card));
     expect(markdown).toContain("# Model card:");
     for (const section of MODEL_CARD_SECTIONS) {
-      expect(markdown).toContain(`## ${section}`);
+      const heading = section
+        .split("-")
+        .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+        .join(" ");
+      expect(markdown).toContain(`## ${heading}`);
     }
   });
 
