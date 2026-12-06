@@ -577,6 +577,22 @@ export type {
   ThresholdPoint,
 } from "./ml/evaluation.js";
 export {
+  createHorizonOperationStream,
+  matchesFilters,
+  normalizeFilters,
+  watch,
+} from "./streaming.js";
+export type {
+  AccountScorer,
+  OperationStream,
+  StreamAlert,
+  StreamFilters,
+  StreamHandle,
+  StreamLifecycleEvent,
+  StreamOperation,
+  WatchOptions,
+} from "./streaming.js";
+export {
   CURRENT_FEATURE_SCHEMA_VERSION,
   DEFAULT_FEATURE_SCHEMA,
   buildVector,
