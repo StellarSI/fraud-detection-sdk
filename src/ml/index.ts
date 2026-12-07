@@ -1,4 +1,12 @@
-/** ML tier contracts and tooling (issues #49-#53). */
+/** ML tier contracts and tooling (issues #49-#54). */
+
+export {
+  MODEL_CARD_SECTIONS,
+  RESPONSIBLE_USE_REFERENCE,
+  generateModelCard,
+  renderModelCard,
+} from "./modelCard.js";
+export type { ModelCard, ModelCardInput } from "./modelCard.js";
 
 export {
   buildTrainingDataset,
