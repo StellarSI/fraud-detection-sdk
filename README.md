@@ -74,7 +74,11 @@ detector.watch({ assets: ["USDC:GA5Z..."] }, (alert) => {
 });
 ```
 
-> `watch()` is planned and not yet implemented. See [ROADMAP.md](ROADMAP.md).
+Streaming is implemented in `src/streaming.ts`: pass filters and an alert
+callback to `watch()`. Filtering happens before scoring, alerts have the same
+`ScoreResult` shape as `scoreAccount`, and lifecycle events are available via
+`onLifecycle`. Provide a fake `OperationStream` and `scorer` in tests. Asset
+filters are composable via `src/streaming/filters.ts`.
 
 ---
 
