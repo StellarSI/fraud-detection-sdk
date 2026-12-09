@@ -107,6 +107,8 @@ export function createResilientStream(
   }
   const maxAttempts = numberInRange(options.maxAttempts, 10, 0, "maxAttempts");
   if (!Number.isInteger(maxAttempts)) throw new ValidationError("maxAttempts must be an integer");
+  const jitter = numberInRange(options.jitter, 0.2, 0, "jitter");
+  if (jitter > 1) throw new ValidationError("jitter must be <= 1");
   const sleep = options.sleep ?? ((ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms)));
   const random = options.random ?? Math.random;
   const lifecycle = options.onLifecycle ?? (() => undefined);

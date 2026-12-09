@@ -89,8 +89,7 @@ describe("stream reconnect and recovery (issue #57)", () => {
     source.fail(new Error("drop"));
     expect(events).toContain("exhausted");
 
-    const other = createResilientStream(source.stream, { sleep: async () => undefined });
-    other.close();
+    resilient.close();
     expect(events).toContain("closed");
   });
 
