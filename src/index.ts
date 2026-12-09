@@ -584,6 +584,18 @@ export type {
   ThresholdPoint,
 } from "./ml/evaluation.js";
 export {
+  normalizeAccounts,
+  runBatch,
+} from "./batch.js";
+export type {
+  BatchItem,
+  BatchOptions,
+  BatchProgress,
+  BatchScorer,
+  BatchSummary,
+  BatchWindow,
+} from "./batch.js";
+export {
   createHorizonOperationStream,
   matchesFilters,
   normalizeFilters,
