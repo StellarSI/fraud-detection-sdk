@@ -584,6 +584,17 @@ export type {
   ThresholdPoint,
 } from "./ml/evaluation.js";
 export {
+  backoffDelay,
+  createResilientStream,
+} from "./streaming/reconnect.js";
+export type {
+  ReconnectConfig,
+  ReconnectEvent,
+  ResilientStream,
+  ResilientStreamOptions,
+  StreamCheckpoint,
+} from "./streaming/reconnect.js";
+export {
   createHorizonOperationStream,
   matchesFilters,
   normalizeFilters,
