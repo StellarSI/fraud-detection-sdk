@@ -548,6 +548,13 @@ export type {
   TrainingOptions,
 } from "./ml/training.js";
 export {
+  MODEL_CARD_SECTIONS,
+  RESPONSIBLE_USE_REFERENCE,
+  generateModelCard,
+  renderModelCard,
+} from "./ml/modelCard.js";
+export type { ModelCard, ModelCardInput } from "./ml/modelCard.js";
+export {
   MODEL_ARTIFACT_MAGIC,
   MODEL_ARTIFACT_VERSION,
   SerializationError,
@@ -576,6 +583,22 @@ export type {
   EvaluationReport,
   ThresholdPoint,
 } from "./ml/evaluation.js";
+export {
+  createHorizonOperationStream,
+  matchesFilters,
+  normalizeFilters,
+  watch,
+} from "./streaming.js";
+export type {
+  AccountScorer,
+  OperationStream,
+  StreamAlert,
+  StreamFilters,
+  StreamHandle,
+  StreamLifecycleEvent,
+  StreamOperation,
+  WatchOptions,
+} from "./streaming.js";
 export {
   CURRENT_FEATURE_SCHEMA_VERSION,
   DEFAULT_FEATURE_SCHEMA,
