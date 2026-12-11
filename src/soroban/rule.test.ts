@@ -63,7 +63,15 @@ describe("Soroban interaction rule (issue #61)", () => {
     expect(createSorobanRule({ contracts: ["NOPE"] }).evaluate(features)).toBeNull();
     expect(createSorobanRule({ functions: ["transfer"] }).evaluate(features)).not.toBeNull();
     expect(createSorobanRule({ functions: ["balance"] }).evaluate(features)).toBeNull();
-    expect(createSorobanRule({ minScore: 1 }).evaluate(features)).toBeNull();
+    // Maximum severity equals a max threshold and still emits.
+    expect(createSorobanRule({ minScore: 1 }).evaluate(features)).not.toBeNull();
+    // A mixed batch has lower severity and is filtered out.
+    expect(
+      createSorobanRule({ minScore: 0.8 }).evaluate({
+        sorobanInvocationCount: 4,
+        sorobanHighRiskCount: 1,
+      })
+    ).toBeNull();
   });
 
   it("stays silent without invocations or when high-risk only is disabled", () => {

@@ -137,7 +137,7 @@ export function createSorobanRule(options: SorobanRuleOptions = {}): Rule {
         ? context["sorobanHighRiskCount"] as number
         : 0;
       const severity = Math.min(1, highRisk / Math.max(1, count));
-      if (severity <= minScore) return null;
+      if (severity < minScore) return null;
       if (options.highRiskOnly !== false && highRisk === 0) return null;
 
       const contract = typeof context["sorobanTopContract"] === "string"
