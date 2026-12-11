@@ -584,16 +584,17 @@ export type {
   ThresholdPoint,
 } from "./ml/evaluation.js";
 export {
-  backoffDelay,
-  createResilientStream,
-} from "./streaming/reconnect.js";
+  MemoryCheckpointStore,
+  checkpointId,
+  resumeBatch,
+} from "./batch/checkpoint.js";
 export type {
-  ReconnectConfig,
-  ReconnectEvent,
-  ResilientStream,
-  ResilientStreamOptions,
-  StreamCheckpoint,
-} from "./streaming/reconnect.js";
+  Checkpoint,
+  CheckpointKey,
+  CheckpointStore,
+  ResumeOptions,
+  ResumeResult,
+} from "./batch/checkpoint.js";
 export {
   createHorizonOperationStream,
   matchesFilters,
