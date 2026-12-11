@@ -247,7 +247,8 @@ describe("createDefaultRuleRegistry", () => {
     expect(ids).toContain("clawback-activity");
     expect(ids).toContain("fan-in-out");
     expect(ids).toContain("counterparty-cluster");
-    expect(ids).toHaveLength(13);
+    expect(ids).toHaveLength(14);
+    expect(ids).toContain("soroban-interaction");
   });
 
   it("composes a real detector through the engine", () => {
