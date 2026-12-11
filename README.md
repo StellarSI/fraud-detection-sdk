@@ -80,7 +80,8 @@ callback to `watch()`. Filtering happens before scoring, alerts have the same
 `onLifecycle`. Provide a fake `OperationStream` and `scorer` in tests. Asset
 filters are composable via `src/streaming/filters.ts`. Resilient reconnects
 with backoff/jitter and checkpoint resume are available in
-`src/streaming/reconnect.ts`.
+`src/streaming/reconnect.ts`. Soroban invocations are parsed by
+`src/soroban/parse.ts`.
 
 ---
 
