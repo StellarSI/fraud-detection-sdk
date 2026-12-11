@@ -128,6 +128,7 @@ The SDK consists of these core modules:
 | `clients/horizon` | Horizon REST client with retry and pagination |
 | `clients/http` | Retry wrapper with exponential backoff |
 | `clients/transactionAnalytics` | transaction-analytics-api adapter (DataSource) |
+| `clients/fundingOptimizer` | funding-optimizer adapter for disbursement risk checks |
 | `clients/errorMapping` | Shared HTTP status → SDK error mapping |
 | `features/velocity` | Velocity features over configurable time windows |
 | `features/graph` | Bounded counterparty graph, degree, clustering, reachability |
