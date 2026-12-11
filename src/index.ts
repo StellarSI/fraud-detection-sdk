@@ -625,6 +625,17 @@ export type {
   FeatureVectorSchema,
 } from "./ml/featureVector.js";
 export {
+  accountFilter,
+  allOf,
+  anyOf,
+  assetFilter,
+  composeFilters,
+  filtersFromConfig,
+  idFilter,
+  not,
+} from "./streaming/filters.js";
+export type { FilterableOperation, StreamFilter } from "./streaming/filters.js";
+export {
   createRulesModelPlugin,
   createStatisticalModelPlugin,
   createMLModelPlugin,
