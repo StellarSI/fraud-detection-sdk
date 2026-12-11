@@ -596,6 +596,29 @@ export type {
   ResumeResult,
 } from "./batch/checkpoint.js";
 export {
+  normalizeAccounts,
+  runBatch,
+} from "./batch.js";
+export type {
+  BatchItem,
+  BatchOptions,
+  BatchProgress,
+  BatchScorer,
+  BatchSummary,
+  BatchWindow,
+} from "./batch.js";
+export {
+  backoffDelay,
+  createResilientStream,
+} from "./streaming/reconnect.js";
+export type {
+  ReconnectConfig,
+  ReconnectEvent,
+  ResilientStream,
+  ResilientStreamOptions,
+  StreamCheckpoint,
+} from "./streaming/reconnect.js";
+export {
   createHorizonOperationStream,
   matchesFilters,
   normalizeFilters,

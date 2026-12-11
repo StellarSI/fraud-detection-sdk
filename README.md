@@ -74,6 +74,11 @@ detector.watch({ assets: ["USDC:GA5Z..."] }, (alert) => {
 });
 ```
 
+Batch scoring over historical windows is implemented in `src/batch.ts`:
+`runBatch(accounts, scorer, { window, onProgress })` uses the same
+`ScoreResult` pipeline as streaming, reports progress and returns a typed
+summary. Checkpoints for long runs are in `src/batch/checkpoint.ts`.
+
 Streaming is implemented in `src/streaming.ts`: pass filters and an alert
 callback to `watch()`. Filtering happens before scoring, alerts have the same
 `ScoreResult` shape as `scoreAccount`, and lifecycle events are available via
