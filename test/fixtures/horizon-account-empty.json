@@ -1,0 +1,12 @@
+{
+  "id": "GCFIRY65OQE7DFP5KLNS2PF2LVZMUZYJX4OZIEQ36N2IQANUB5XVYOJR",
+  "account_id": "GCFIRY65OQE7DFP5KLNS2PF2LVZMUZYJX4OZIEQ36N2IQANUB5XVYOJR",
+  "sequence": "1",
+  "subentry_count": 0,
+  "balances": [
+    {
+      "balance": "100.0000000",
+      "asset_type": "native"
+    }
+  ]
+}

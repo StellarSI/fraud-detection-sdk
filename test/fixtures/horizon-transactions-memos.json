@@ -1,0 +1,11 @@
+{
+  "_embedded": {
+    "records": [
+      { "id": "tx-none", "hash": "0001", "successful": true, "memo_type": "none" },
+      { "id": "tx-text", "hash": "0002", "successful": true, "memo_type": "text", "memo": "invoice-42" },
+      { "id": "tx-id", "hash": "0003", "successful": true, "memo_type": "id", "memo": "987654321" },
+      { "id": "tx-hash", "hash": "0004", "successful": true, "memo_type": "hash", "memo": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=" },
+      { "id": "tx-return", "hash": "0005", "successful": true, "memo_type": "return", "memo": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB=" }
+    ]
+  }
+}
