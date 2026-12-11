@@ -584,6 +584,18 @@ export type {
   ThresholdPoint,
 } from "./ml/evaluation.js";
 export {
+  MemoryCheckpointStore,
+  checkpointId,
+  resumeBatch,
+} from "./batch/checkpoint.js";
+export type {
+  Checkpoint,
+  CheckpointKey,
+  CheckpointStore,
+  ResumeOptions,
+  ResumeResult,
+} from "./batch/checkpoint.js";
+export {
   normalizeAccounts,
   runBatch,
 } from "./batch.js";
@@ -595,6 +607,7 @@ export type {
   BatchSummary,
   BatchWindow,
 } from "./batch.js";
+export {
   backoffDelay,
   createResilientStream,
 } from "./streaming/reconnect.js";
