@@ -43,6 +43,7 @@ import { createMultisigAuthorizationRule } from "./multisigAuth.js";
 import { createClawbackActivityRule } from "./clawbackActivity.js";
 import { createFanInOutRule } from "./fanInOut.js";
 import { createCounterpartyClusterRule } from "./counterpartyCluster.js";
+import { createSorobanRule } from "../soroban/rule.js";
 
 /** Every detector rule (#26-#37, #44), registered by default. */
 const DETECTOR_RULES: readonly Rule[] = [
@@ -59,6 +60,7 @@ const DETECTOR_RULES: readonly Rule[] = [
   createClawbackActivityRule(),
   createFanInOutRule(),
   createCounterpartyClusterRule(),
+  createSorobanRule(),
 ];
 
 /** Options for {@link RuleRegistry}. */

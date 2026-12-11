@@ -136,6 +136,7 @@ The SDK consists of these core modules:
 | `graph/degreeFeatures` | Reusable in/out/total degree with a recent-ledger window |
 | `ml/featureVector` | Versioned feature schema and stable numeric vector builder |
 | `ml/evaluation` | Precision/recall/F1/AUC, confusion matrix and threshold sweeps |
+| `soroban/rule` | Soroban interaction rule and feature provider for the scoring pipeline |
 | `streaming/filters` | Composable asset/account filters evaluated before scoring |
 | `ml/modelCard` | Model card generation with version/performance auto-fill |
 | `ml/training` | Deterministic trainer for labeled feature vectors |

@@ -31,6 +31,7 @@ import { createVelocityFeatureProvider } from "./velocity.js";
 import { createGraphFeatureProvider } from "./graph.js";
 import { createClusteringFeatureProvider } from "../graph/clustering.js";
 import { createDegreeFeatureProvider } from "../graph/degreeFeatures.js";
+import { createSorobanFeatureProvider } from "../soroban/rule.js";
 import { createAssetFeatureProvider } from "./assets.js";
 import { createMemoFeatureProvider } from "./memo.js";
 import { createLifecycleFeatureProvider } from "./lifecycle.js";
@@ -262,6 +263,7 @@ export function createDefaultFeatureProviders(): FeatureProvider[] {
     createLifecycleFeatureProvider(),
     createClusteringFeatureProvider(),
     createDegreeFeatureProvider(),
+    createSorobanFeatureProvider(),
   ];
 }
 

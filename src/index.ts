@@ -584,6 +584,15 @@ export type {
   ThresholdPoint,
 } from "./ml/evaluation.js";
 export {
+  createSorobanFeatureProvider,
+  createSorobanRule,
+  parseInvocations,
+} from "./soroban/rule.js";
+export type {
+  Invocation,
+  SorobanRuleOptions,
+} from "./soroban/rule.js";
+export {
   MemoryCheckpointStore,
   checkpointId,
   resumeBatch,
