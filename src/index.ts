@@ -595,6 +595,16 @@ export type {
   BatchSummary,
   BatchWindow,
 } from "./batch.js";
+  backoffDelay,
+  createResilientStream,
+} from "./streaming/reconnect.js";
+export type {
+  ReconnectConfig,
+  ReconnectEvent,
+  ResilientStream,
+  ResilientStreamOptions,
+  StreamCheckpoint,
+} from "./streaming/reconnect.js";
 export {
   createHorizonOperationStream,
   matchesFilters,
@@ -624,6 +634,17 @@ export type {
   FeatureVector,
   FeatureVectorSchema,
 } from "./ml/featureVector.js";
+export {
+  accountFilter,
+  allOf,
+  anyOf,
+  assetFilter,
+  composeFilters,
+  filtersFromConfig,
+  idFilter,
+  not,
+} from "./streaming/filters.js";
+export type { FilterableOperation, StreamFilter } from "./streaming/filters.js";
 export {
   createRulesModelPlugin,
   createStatisticalModelPlugin,

@@ -83,7 +83,9 @@ Streaming is implemented in `src/streaming.ts`: pass filters and an alert
 callback to `watch()`. Filtering happens before scoring, alerts have the same
 `ScoreResult` shape as `scoreAccount`, and lifecycle events are available via
 `onLifecycle`. Provide a fake `OperationStream` and `scorer` in tests. Asset
-filters are composable via `src/streaming/filters.ts`.
+filters are composable via `src/streaming/filters.ts`. Resilient reconnects
+with backoff/jitter and checkpoint resume are available in
+`src/streaming/reconnect.ts`.
 
 ---
 
@@ -139,6 +141,7 @@ The SDK consists of these core modules:
 | `graph/degreeFeatures` | Reusable in/out/total degree with a recent-ledger window |
 | `ml/featureVector` | Versioned feature schema and stable numeric vector builder |
 | `ml/evaluation` | Precision/recall/F1/AUC, confusion matrix and threshold sweeps |
+| `streaming/filters` | Composable asset/account filters evaluated before scoring |
 | `ml/modelCard` | Model card generation with version/performance auto-fill |
 | `ml/training` | Deterministic trainer for labeled feature vectors |
 | `ml/serialization` | Versioned, validated model artifacts for persistence |
