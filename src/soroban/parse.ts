@@ -120,7 +120,10 @@ export function parseInvocation(
     raw.args ??
     raw.parameters;
 
-  const operationIndex = firstString(raw, ["operation_index"]);
+  const operationIndex =
+    typeof raw.operation_index === "number"
+      ? String(raw.operation_index)
+      : firstString(raw, ["operation_index"]);
   const id = operationIndex ? `${transaction.id}:${operationIndex}` : transaction.id;
   return {
     id,
