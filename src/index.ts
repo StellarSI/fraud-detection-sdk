@@ -584,6 +584,13 @@ export type {
   ThresholdPoint,
 } from "./ml/evaluation.js";
 export {
+  HIGH_RISK_FUNCTIONS,
+  isSorobanInvocation,
+  parseInvocation,
+  parseInvocations,
+} from "./soroban/parse.js";
+export type { SorobanInvocation } from "./soroban/parse.js";
+export {
   MemoryCheckpointStore,
   checkpointId,
   resumeBatch,
