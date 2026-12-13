@@ -584,12 +584,14 @@ export type {
   ThresholdPoint,
 } from "./ml/evaluation.js";
 export {
-  HIGH_RISK_FUNCTIONS,
-  isSorobanInvocation,
-  parseInvocation,
+  createSorobanFeatureProvider,
+  createSorobanRule,
   parseInvocations,
-} from "./soroban/parse.js";
-export type { SorobanInvocation } from "./soroban/parse.js";
+} from "./soroban/rule.js";
+export type {
+  Invocation,
+  SorobanRuleOptions,
+} from "./soroban/rule.js";
 export {
   MemoryCheckpointStore,
   checkpointId,
