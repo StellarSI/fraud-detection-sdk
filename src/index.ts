@@ -84,6 +84,18 @@ export {
   normalizeTransactionAnalyticsFlow,
   validateAccountId as validateTransactionAnalyticsAccountId,
 } from "./clients/transactionAnalytics.js";
+export {
+  FUNDING_OPTIMIZER_ENDPOINTS,
+  FundingOptimizerClient,
+  createFundingOptimizerClient,
+  normalizeAllocationLine,
+  normalizeRiskCheck,
+} from "./clients/fundingOptimizer.js";
+export type {
+  DisbursementRiskCheck,
+  FundingAllocationLine,
+  FundingOptimizerClientOptions,
+} from "./clients/fundingOptimizer.js";
 export type {
   Account,
   AccountBalance,
